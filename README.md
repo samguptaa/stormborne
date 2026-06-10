@@ -151,22 +151,22 @@ Custom type scale `text-display-xl/lg/md` uses `clamp()` for fluid sizing.
 
 ## Deploying
 
-### Vercel (recommended)
+The site is configured as a **fully static export** and ships to **Cloudflare
+Pages via GitHub Actions** for `stormborne.org`. See
+[**DEPLOY.md**](DEPLOY.md) for the full one-page guide — Cloudflare token
+setup, GitHub secrets, DNS, and rollback.
 
-1. Push to a Git repo.
-2. Import the repo into Vercel.
-3. Framework preset: **Next.js**. Build command: `npm run build`. Output: handled
-   automatically. Node version: **22** (or set `NODE_VERSION=22` in env vars).
-4. Add the custom domain in Vercel → Settings → Domains.
+The short version:
 
-The site has no API routes, no environment variables, and no database — it
-will Just Work on Vercel's free tier.
+1. Push the repo to GitHub.
+2. Set two GitHub secrets — `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
+3. [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) takes it
+   from there: production on push to `main`, preview URLs on PRs.
+4. Add `stormborne.org` as a custom domain in the Pages project.
 
-### Static export (Netlify / Cloudflare Pages / S3)
-
-Add `output: 'export'` to `next.config.mjs` for a fully static bundle. The
-only dynamic page is `/insights/[slug]` — convert it to `generateStaticParams`
-or remove the placeholder before exporting.
+To switch hosts later: remove `output: 'export'` from
+[`next.config.mjs`](next.config.mjs) and the site reverts to a regular
+Next.js app deployable to Vercel, Netlify, or any Node-18+ host.
 
 ---
 

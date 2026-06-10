@@ -38,10 +38,10 @@ function estimate(goal: Goal | null, stage: Stage | null, budget: number) {
       : 'Plenty of room to do this properly, including AI and ongoing CRO.';
 
   const recommendedServices = {
-    launch: ['Brand Identity', 'Web Design', 'Web Development'],
-    rebuild: ['Web Design', 'Web Development', 'Conversion Optimisation'],
-    automate: ['AI Automation', 'AI Agents', 'Web Development'],
-    grow: ['Conversion Optimisation', 'Paid Media', 'AI Agents']
+    launch: ['Brand Identity', 'Web Design', 'Website Development'],
+    rebuild: ['Web Design', 'Website Development', 'SEO & Conversion'],
+    automate: ['AI Workflow Automation', 'AI Chatbot Assistant', 'AI Voice Agent'],
+    grow: ['CRM Integration', 'Data Pipelines', 'SEO & Conversion']
   }[goal];
 
   return { ...base, fit, recommendedServices };

@@ -3,6 +3,21 @@ import Link from 'next/link';
 import { PageHeader } from '@/components/PageHeader';
 import { ContactCTA } from '@/components/ContactCTA';
 
+const insightSlugs = [
+  'ai-agents-without-theatre',
+  'the-rebuild-or-restore-question',
+  'pricing-as-positioning',
+  'after-the-launch-tuesday',
+  'design-systems-for-small-teams',
+  'measuring-what-matters'
+];
+
+export async function generateStaticParams() {
+  return insightSlugs.map((slug) => ({ slug }));
+}
+
+export const dynamicParams = false;
+
 export const metadata: Metadata = {
   title: 'Insight',
   description: 'A field note from the Stormborne studio.'

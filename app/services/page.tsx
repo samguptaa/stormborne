@@ -18,11 +18,11 @@ export default function ServicesPage() {
         eyebrow="Services"
         title={
           <>
-            Ten disciplines.<br />
+            Twelve disciplines.<br />
             <span className="italic text-storm">One studio.</span>
           </>
         }
-        intro="Pick one, pick four. Most engagements use a small bundle — a website rebuild with the AI workflow that justifies it, a brand refresh with the CRO programme to compound it. We scope to outcomes, not departments."
+        intro="Pick one, pick four. Most engagements bundle a website rebuild with the AI voice agent that finally answers the phone, or a bespoke platform with the data pipelines that make it tell the truth. We scope to outcomes, not departments — and every service below leads with the business it changes."
       />
 
       <section className="py-12 md:py-20">

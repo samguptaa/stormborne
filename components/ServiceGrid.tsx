@@ -15,15 +15,15 @@ export function ServiceGrid() {
           <div>
             <div className="eyebrow mb-4">What we do</div>
             <h2 className="font-display text-display-lg max-w-[18ch]">
-              Ten disciplines.
+              Twelve disciplines.
               <br />
               <span className="italic text-storm">One studio.</span>
             </h2>
           </div>
           <p className="max-w-md text-ink/70 text-lg">
-            We pair the craft of a brand studio with the discipline of a product team
-            — and the new tooling of an AI shop. Most projects use three or four of
-            the disciplines below.
+            Design, engineering, AI, and the operational plumbing that turns all of
+            them into real business outcomes. Most engagements bundle three or four
+            of the disciplines below — each line tells you exactly what it changes.
           </p>
         </div>
 

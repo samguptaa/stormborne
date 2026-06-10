@@ -15,19 +15,19 @@ export const services: Service[] = [
     number: '01',
     slug: 'web-design',
     title: 'Web Design',
-    tagline: 'Interfaces that earn attention.',
+    tagline: 'Interfaces that convert, not just impress.',
     blurb:
-      'Editorial layouts, considered typography, and motion that feels intentional. Every pixel justifies its rent.',
+      'Editorial layouts, considered typography, and motion with intent. Every screen earns attention and routes it toward the action that matters to your business.',
     outcomes: [
-      'Brand-defining first impressions',
-      'Clear hierarchy that converts visitors',
-      'Design systems your team can extend'
+      'Higher conversion at every funnel step — typically 12–28% on primary CTAs',
+      'A first impression that closes deals before sales even speaks',
+      'Lower bounce on first visit and longer engaged sessions'
     ],
     deliverables: [
-      'Discovery & wireframes',
-      'Hi-fidelity Figma system',
-      'Interaction & motion specs',
-      'Prototype walkthroughs'
+      'Discovery, audience map and wireframes',
+      'Hi-fidelity Figma design system',
+      'Interaction & motion specifications',
+      'Clickable prototype walkthroughs'
     ],
     pairs: ['web-development', 'brand-identity'],
     imageHue: '#5B5BFF'
@@ -35,191 +35,233 @@ export const services: Service[] = [
   {
     number: '02',
     slug: 'web-development',
-    title: 'Web Development',
-    tagline: 'Built once. Built right.',
+    title: 'Website Development',
+    tagline: 'Engineered for speed, search, and scale.',
     blurb:
-      'Hand-coded Next.js, Astro, or Webflow builds — fast, accessible, search-friendly, and easy for your team to own.',
+      'Production-grade Next.js, Astro, or headless builds — fast, accessible, indexable, and easy for your in-house team to own and extend.',
     outcomes: [
-      'Sub-1s loads on real networks',
-      '95+ Lighthouse across the board',
-      'CMS your marketing team will actually use'
+      'Sub-1-second loads on real devices and networks',
+      'Top-quartile Core Web Vitals — direct lift on organic ranking',
+      'Marketing iteration without engineering bottlenecks'
     ],
     deliverables: [
-      'Next.js / Astro build',
-      'Headless CMS integration',
-      'Analytics & event tracking',
-      'CI deploys & handover docs'
+      'Hand-built Next.js / Astro front-end',
+      'Headless CMS integration (Sanity, Storyblok, Contentful)',
+      'Analytics, attribution and event tracking',
+      'CI/CD deploys and a written handover'
     ],
-    pairs: ['web-design', 'seo-performance'],
+    pairs: ['web-design', 'seo-conversion'],
     imageHue: '#E8FF52'
   },
   {
     number: '03',
-    slug: 'ai-automation',
-    title: 'AI Automation',
-    tagline: 'The work, without the work.',
+    slug: 'bespoke-platforms',
+    title: 'Bespoke Platforms & Internal Tools',
+    tagline: 'Software that fits your business — not the other way round.',
     blurb:
-      'We map the busywork hiding inside your operations and replace it with reliable agents, workflows, and integrations.',
+      'Custom client portals, operations dashboards, internal apps, and bespoke SaaS — for when off-the-shelf tools stop fitting and spreadsheets start sprawling.',
     outcomes: [
-      'Reclaim 20–60 hours per week per team',
-      'Fewer dropped balls between tools',
-      'Audit trails your ops lead can defend'
+      'Operators save 10–40 hours per week against manual workflows',
+      'Live decisions backed by real data, not stale CSV exports',
+      'A system your team actually wants to use'
     ],
     deliverables: [
-      'Process audit & automation map',
-      'Agent / workflow build (n8n, Make, custom)',
-      'LLM orchestration & evals',
-      'Observability & handover'
+      'Solution architecture and data model',
+      'Custom front-end and API build',
+      'Role-based auth, audit logs, observability',
+      'Documentation and team training'
     ],
-    pairs: ['ai-agents', 'web-development'],
-    imageHue: '#FF7849'
-  },
-  {
-    number: '04',
-    slug: 'brand-identity',
-    title: 'Brand Identity',
-    tagline: 'A point of view, made visible.',
-    blurb:
-      'Logos, marks, type systems, and verbal identity that holds up across every surface you ship.',
-    outcomes: [
-      'Distinct in a crowded category',
-      'Consistent across web, deck, and product',
-      'A brand book your team will reference'
-    ],
-    deliverables: [
-      'Positioning & narrative',
-      'Logo & wordmark system',
-      'Type, colour, motion principles',
-      'Brand guidelines doc'
-    ],
-    pairs: ['web-design', 'content-strategy'],
+    pairs: ['web-development', 'data-pipelines'],
     imageHue: '#0B0D10'
   },
   {
-    number: '05',
-    slug: 'ecommerce',
-    title: 'E-commerce',
-    tagline: 'Shopfronts that sell while you sleep.',
+    number: '04',
+    slug: 'ai-integration',
+    title: 'AI Integration & Implementation',
+    tagline: 'AI woven into the work — not bolted on the side.',
     blurb:
-      'Shopify, Shopify Hydrogen, and custom commerce — from PDP polish to full re-platforming.',
+      'Embed Claude, GPT, and open-weight models into the products and processes you already run, with the evals, guardrails, and observability to keep them dependable in production.',
     outcomes: [
-      'Higher conversion at every funnel step',
-      'AOV lift via merchandising & UX',
-      'A stack your ops team can scale'
+      'Ship new product capabilities customers will pay for',
+      'Faster team velocity without expanding headcount',
+      'Measurable lift on the metric your board cares about'
     ],
     deliverables: [
-      'Storefront UX & build',
-      'Subscriptions, bundles, upsells',
-      'CRO experiment roadmap',
-      'Email & retention flows'
+      'Use-case scoping and ROI model',
+      'Model selection, prompts and tool design',
+      'Evaluation suite and observability',
+      'Production rollout and enablement'
     ],
-    pairs: ['conversion-optimization', 'paid-media'],
+    pairs: ['ai-chatbot', 'ai-automation'],
     imageHue: '#5B5BFF'
   },
   {
-    number: '06',
-    slug: 'seo-performance',
-    title: 'SEO & Performance',
-    tagline: 'Found, fast, and forever indexed.',
+    number: '05',
+    slug: 'ai-chatbot',
+    title: 'AI Chatbot Assistants',
+    tagline: 'A teammate on every page, around the clock.',
     blurb:
-      'Technical SEO, content architecture, and Core Web Vitals work that compounds month after month.',
+      'Customer-facing assistants and internal copilots grounded in your knowledge base, product, and policies — with confident handoffs to humans the moment certainty drops.',
     outcomes: [
-      'Sustained organic growth',
-      'Top-quartile Core Web Vitals',
-      'Schema and structured data done right'
+      'Resolve 40–70% of tier-1 inquiries automatically',
+      '24/7 support coverage without overnight staffing',
+      'Sales motion that qualifies and books while you sleep'
     ],
     deliverables: [
-      'Technical audit & roadmap',
-      'On-page & schema implementation',
-      'Topical content briefs',
-      'Monthly reporting cadence'
+      'Knowledge ingestion and retrieval (RAG)',
+      'Conversation design and brand voice tuning',
+      'Handoff, escalation and CRM logging',
+      'Evals, guardrails and weekly tuning'
     ],
-    pairs: ['content-strategy', 'web-development'],
+    pairs: ['ai-voice-agent', 'ai-integration'],
     imageHue: '#E8FF52'
   },
   {
-    number: '07',
-    slug: 'paid-media',
-    title: 'Paid Media',
-    tagline: 'Spend that proves itself.',
+    number: '06',
+    slug: 'ai-voice-agent',
+    title: 'AI Voice Calling Agents',
+    tagline: 'Pick up every call. Qualify every lead.',
     blurb:
-      'Meta, Google, LinkedIn, and TikTok — with creative we make, copy we test, and dashboards you trust.',
+      'Conversational voice agents that answer inbound calls, qualify leads, book appointments, recover no-shows, and route hot opportunities to your team in real time.',
     outcomes: [
-      'Lower CAC quarter over quarter',
-      'Creative cadence that beats fatigue',
-      'Full-funnel attribution clarity'
+      'Zero missed calls — including evenings, weekends, and peak demand',
+      'Instant lead qualification, no human latency',
+      'Measurable lift in show-up and booking conversion rates'
     ],
     deliverables: [
-      'Channel strategy & budget split',
-      'Creative production & iteration',
-      'Conversion API & tracking setup',
-      'Weekly experiment reports'
+      'Voice agent design and dialogue model',
+      'Telephony integration (Twilio, Vapi, Telnyx)',
+      'Calendar, CRM and ticketing handoff',
+      'Call review dashboard and tuning loop'
     ],
-    pairs: ['conversion-optimization', 'ecommerce'],
+    pairs: ['ai-chatbot', 'crm-integration'],
     imageHue: '#FF7849'
   },
   {
-    number: '08',
-    slug: 'ai-agents',
-    title: 'AI Agents & Copilots',
-    tagline: 'A teammate that never sleeps.',
+    number: '07',
+    slug: 'ai-automation',
+    title: 'AI Workflow Automation',
+    tagline: 'The busywork, gone — quietly.',
     blurb:
-      'Customer-facing assistants, internal copilots, and RAG over your knowledge — shipped with evals, not vibes.',
+      'We map the manual steps hiding inside your operations and replace them with reliable agents, triggers, and integrations across the tools you already use.',
     outcomes: [
-      'Resolve 40–70% of tier-1 tickets',
-      'Faster sales motion with grounded answers',
-      'Knowledge that updates itself'
+      'Reclaim 20–60 hours per week per affected team',
+      'Fewer dropped balls between systems and stakeholders',
+      'Audit trails your ops lead can stand behind'
     ],
     deliverables: [
-      'Use-case scoping & ROI model',
-      'Agent build (Claude, GPT, open-weights)',
-      'Evals, guardrails, observability',
-      'Team enablement & rollout'
+      'Process audit and automation roadmap',
+      'Workflow build (n8n, Make, Zapier or custom)',
+      'LLM orchestration where it pays off',
+      'Monitoring, alerting and handover'
     ],
-    pairs: ['ai-automation', 'web-development'],
+    pairs: ['crm-integration', 'invoice-automation'],
+    imageHue: '#5B5BFF'
+  },
+  {
+    number: '08',
+    slug: 'crm-integration',
+    title: 'CRM Integration & Setup',
+    tagline: 'One source of truth for revenue.',
+    blurb:
+      'HubSpot, Salesforce, Pipedrive, Attio, or Close — configured properly, integrated with your wider stack, and automated against the lifecycle you actually run.',
+    outcomes: [
+      'Clean pipeline visibility for sales and leadership',
+      'No more "where did that lead go?" — every touch logged',
+      'Forecasting that doesn’t lie to the board'
+    ],
+    deliverables: [
+      'CRM architecture and data model',
+      'Implementation, migration and dedup',
+      'Lifecycle automations and lead scoring',
+      'Reporting, dashboards and team training'
+    ],
+    pairs: ['ai-automation', 'data-pipelines'],
     imageHue: '#0B0D10'
   },
   {
     number: '09',
-    slug: 'content-strategy',
-    title: 'Content & Strategy',
-    tagline: 'Story before sprint.',
+    slug: 'invoice-automation',
+    title: 'Invoice & Finance Automation',
+    tagline: 'Get paid faster, with fewer fingers on the keyboard.',
     blurb:
-      'Positioning, narrative, and messaging architecture — so what you ship later actually lands.',
+      'Automated invoice generation, sending, dunning, reconciliation, and reporting across Stripe, Xero, QuickBooks, NetSuite, and your CRM. Built once, runs forever.',
     outcomes: [
-      'Sharper market positioning',
-      'A messaging house your team rallies around',
-      'Editorial calendar with intent, not filler'
+      'Days Sales Outstanding down 20–40% in the first quarter',
+      'Finance team unblocked from manual chasing and matching',
+      'Real-time cash visibility for the leadership team'
     ],
     deliverables: [
-      'Positioning workshops',
-      'Messaging framework',
-      'Site & sales copy',
-      'Editorial calendar & briefs'
+      'Billing flow design end-to-end',
+      'Stripe / Xero / QuickBooks integration',
+      'Dunning, reminders and recovery flows',
+      'Finance dashboard and reporting'
     ],
-    pairs: ['brand-identity', 'seo-performance'],
-    imageHue: '#5B5BFF'
+    pairs: ['crm-integration', 'data-pipelines'],
+    imageHue: '#E8FF52'
   },
   {
     number: '10',
-    slug: 'conversion-optimization',
-    title: 'Conversion Optimisation',
-    tagline: 'Compound interest, but for funnels.',
+    slug: 'data-pipelines',
+    title: 'Data Pipelines & Cleaning',
+    tagline: 'Decisions are only as good as the data underneath them.',
     blurb:
-      'Quant + qual research, experiment design, and shipping the changes that move the metric that matters.',
+      'ETL pipelines, warehouse builds, deduplication, and ongoing data quality work — so your dashboards, AI features, and forecasts stop disagreeing with each other.',
     outcomes: [
-      '8–25% lift on primary conversion',
-      'A testing culture, not a vanity backlog',
-      'Decisions rooted in real user data'
+      'A single, trusted source of truth across systems',
+      'Dashboards leadership will actually act on',
+      'AI features grounded in clean, fresh, complete data'
     ],
     deliverables: [
-      'Heuristic & analytics audit',
-      'Hypothesis backlog',
-      'A/B test programme',
-      'Quarterly impact readouts'
+      'Source-system audit and schema design',
+      'Pipelines (Fivetran, Airbyte or custom)',
+      'Warehouse build (BigQuery, Snowflake, Postgres)',
+      'Data quality monitoring and ownership'
     ],
-    pairs: ['paid-media', 'web-design'],
-    imageHue: '#E8FF52'
+    pairs: ['bespoke-platforms', 'crm-integration'],
+    imageHue: '#FF7849'
+  },
+  {
+    number: '11',
+    slug: 'brand-identity',
+    title: 'Brand Identity',
+    tagline: 'A point of view, made visible.',
+    blurb:
+      'Positioning, narrative, marks, type systems, and verbal identity that hold up across every surface — and that your sales and marketing teams can actually use.',
+    outcomes: [
+      'Distinct in a crowded category — easier to be remembered, easier to recommend',
+      'Consistent across web, deck, product and ads',
+      'Brand equity that compounds with every campaign'
+    ],
+    deliverables: [
+      'Positioning, narrative and messaging house',
+      'Logo, wordmark and visual system',
+      'Type, colour and motion principles',
+      'Brand guidelines document'
+    ],
+    pairs: ['web-design', 'seo-conversion'],
+    imageHue: '#0B0D10'
+  },
+  {
+    number: '12',
+    slug: 'seo-conversion',
+    title: 'SEO & Conversion Optimisation',
+    tagline: 'Found, then converted.',
+    blurb:
+      'Technical SEO, Core Web Vitals, structured data, and a CRO experiment programme that turns sustained organic growth into pipeline you can forecast.',
+    outcomes: [
+      'Sustained, compounding organic traffic month after month',
+      '8–25% lift on primary conversion within a quarter',
+      'A testing culture rooted in real user behaviour, not opinions'
+    ],
+    deliverables: [
+      'Technical SEO audit and roadmap',
+      'On-page, schema and content briefs',
+      'A/B testing programme and tooling',
+      'Monthly performance readouts'
+    ],
+    pairs: ['web-design', 'brand-identity'],
+    imageHue: '#5B5BFF'
   }
 ];
 
@@ -249,7 +291,7 @@ export const caseStudies: CaseStudy[] = [
     brief:
       'Nordvale serves multigenerational families across the UK and Switzerland. Their digital surface looked like every other private bank — vague, beige, forgettable.',
     approach:
-      'We rebuilt the brand around a single idea: deliberate motion. New mark, editorial typography, and a site that opens like a hand-bound report. We also shipped an AI advisor concierge that briefs partners before client calls.',
+      'We rebuilt the brand around a single idea: deliberate motion. New mark, editorial typography, and a site that opens like a hand-bound report. We layered in an AI chatbot that briefs partners before client calls.',
     outcome:
       'Inbound qualified leads tripled in the first quarter, with a measurable lift in time-on-page and a marked drop in “same brochure as everyone else” feedback from prospects.',
     metrics: [
@@ -257,7 +299,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Page weight', value: '−63%' },
       { label: 'Partner-prep time', value: '−41%' }
     ],
-    services: ['Brand Identity', 'Web Design', 'AI Agents'],
+    services: ['Brand Identity', 'Web Design', 'AI Chatbot Assistants'],
     accent: '#1F2A44'
   },
   {
@@ -270,15 +312,15 @@ export const caseStudies: CaseStudy[] = [
     brief:
       'A network of independent surgical clinics needed to reduce phone-line strain without compromising the personal touch their reputation depends on.',
     approach:
-      'We mapped the intake flow end-to-end, built a calm, accessible booking surface, and layered in an LLM triage agent grounded in their clinical playbooks — with a clear handoff to human staff whenever certainty drops.',
+      'We mapped the intake flow end-to-end, built a calm, accessible booking surface, and deployed an AI voice agent for inbound calls — paired with an AI chatbot on the site. Both hand off to reception with full transcript and context the moment certainty drops.',
     outcome:
-      'Three clinics piloted in week one. By month three, the agent was handling six in ten first-touches and the reception team was finally able to focus on the cases that needed them.',
+      'Three clinics piloted in week one. By month three, the agents were handling six in ten first-touches and the reception team was finally able to focus on the cases that needed them.',
     metrics: [
       { label: 'Tier-1 deflection', value: '62%' },
       { label: 'Booking completion', value: '+38%' },
       { label: 'Patient CSAT', value: '4.8 / 5' }
     ],
-    services: ['AI Automation', 'Web Development', 'CRO'],
+    services: ['AI Voice Calling Agents', 'AI Chatbot Assistants', 'Website Development'],
     accent: '#0F3D3E'
   },
   {
@@ -291,7 +333,7 @@ export const caseStudies: CaseStudy[] = [
     brief:
       'A DTC essentials brand with cult product and chaotic infrastructure. Three storefronts, two CRMs, no single view of the customer.',
     approach:
-      'We rebuilt on Shopify Hydrogen, unified the data layer, and shipped a subscription experience that finally matched their packaging. Then a content engine to keep the journal honest.',
+      'We rebuilt the front-end on a headless stack, consolidated their CRMs into HubSpot with clean lifecycle automations, and stood up a daily data pipeline so finance and marketing finally read the same numbers.',
     outcome:
       'Higher AOV, lower CAC, and a returning-customer ratio their CFO actually believes.',
     metrics: [
@@ -299,7 +341,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Returning revenue', value: '+44%' },
       { label: 'CAC', value: '−19%' }
     ],
-    services: ['E-commerce', 'Brand Identity', 'Paid Media'],
+    services: ['Website Development', 'CRM Integration & Setup', 'Data Pipelines & Cleaning'],
     accent: '#4F6B2D'
   },
   {
@@ -312,7 +354,7 @@ export const caseStudies: CaseStudy[] = [
     brief:
       'A mid-market freight company running half its business through email and the other half through Excel. Decisions were slow because the data was slow.',
     approach:
-      'We rebuilt the ops surface from scratch — a single internal app pulling from their TMS, accounting system, and driver app, with an AI co-pilot that surfaces what to look at first thing each morning.',
+      'We rebuilt the ops surface from scratch as a bespoke internal platform pulling from their TMS, accounting system, and driver app, with an AI workflow that triages every morning and surfaces the dispatch decisions that need a human first.',
     outcome:
       'Their dispatchers stopped chasing tabs. The CFO stopped chasing dispatchers.',
     metrics: [
@@ -320,7 +362,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'On-time delivery', value: '+11%' },
       { label: 'Hours saved / week', value: '142' }
     ],
-    services: ['AI Automation', 'Web Development', 'Brand Identity'],
+    services: ['Bespoke Platforms & Internal Tools', 'AI Workflow Automation', 'Data Pipelines & Cleaning'],
     accent: '#1B1E26'
   },
   {
@@ -333,7 +375,7 @@ export const caseStudies: CaseStudy[] = [
     brief:
       'A collection of independent hotels needed a unified digital presence without losing the character that made each property special.',
     approach:
-      'A modular site system per property, sharing one quiet design language. A booking flow that loads in under a second and remembers what you almost booked last time.',
+      'A modular site system per property, sharing one quiet design language. A booking flow that loads in under a second and remembers what you almost booked last time, with an SEO programme that finally beats the OTAs on their own keywords.',
     outcome:
       'Direct bookings now outpace OTA channels for the first time. The brand finally feels like the rooms.',
     metrics: [
@@ -341,7 +383,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Mobile conversion', value: '+34%' },
       { label: 'OTA dependency', value: '−22%' }
     ],
-    services: ['Web Design', 'Web Development', 'CRO'],
+    services: ['Web Design', 'Website Development', 'SEO & Conversion Optimisation'],
     accent: '#6B4A2A'
   },
   {
@@ -354,15 +396,15 @@ export const caseStudies: CaseStudy[] = [
     brief:
       'A challenger sportswear brand outgrowing its founder-built site. They needed retail-grade execution without the retail-grade overhead.',
     approach:
-      'A faster Shopify build, a paid media engine with creative iterated weekly, and a pre-order playbook that turns drops into events.',
+      'A faster headless storefront, an invoice and refund automation layer for their growing wholesale arm, and a pre-order playbook that turns drops into events.',
     outcome:
       'Their last drop sold through in nine hours with the highest margin quarter on record.',
     metrics: [
       { label: 'Drop sell-through', value: '100%' },
       { label: 'ROAS', value: '4.6x' },
-      { label: 'Email revenue', value: '+62%' }
+      { label: 'DSO (wholesale)', value: '−42%' }
     ],
-    services: ['E-commerce', 'Paid Media', 'Web Design'],
+    services: ['Brand Identity', 'Website Development', 'Invoice & Finance Automation'],
     accent: '#7B1E1E'
   },
   {
@@ -375,7 +417,7 @@ export const caseStudies: CaseStudy[] = [
     brief:
       'A growing firm losing first calls to slower response times. The website looked the part — the process behind it didn’t.',
     approach:
-      'A new intake assistant grounded in their matter types, with a confidence-aware handoff to the partner team. The site became a real funnel, not a brochure.',
+      'A new AI voice agent for inbound calls and an AI chatbot for the site, both grounded in their matter types and routed through the partner team. The website became a real funnel, not a brochure.',
     outcome:
       'Same partners, twice the qualified pipeline.',
     metrics: [
@@ -383,7 +425,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Avg response time', value: '< 4 min' },
       { label: 'No-show rate', value: '−48%' }
     ],
-    services: ['AI Agents', 'Web Design', 'Content Strategy'],
+    services: ['AI Voice Calling Agents', 'AI Chatbot Assistants', 'Web Design'],
     accent: '#243B53'
   },
   {
@@ -396,7 +438,7 @@ export const caseStudies: CaseStudy[] = [
     brief:
       'Five years of feature shipping had left the brand muddled and the site fragmented. They needed a single, honest story.',
     approach:
-      'A positioning sprint, then a new identity and site that put the wedge front and centre. We also built the LLM-powered onboarding flow inside the product.',
+      'A positioning sprint, then a new identity and site that put the wedge front and centre. We also embedded an AI integration inside the product that finally turned onboarding into a guided, value-first experience.',
     outcome:
       'Sign-ups climbed, time-to-value dropped, and inbound mentions doubled in the first 90 days.',
     metrics: [
@@ -404,7 +446,7 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Activation rate', value: '+31%' },
       { label: 'Brand search', value: '2x' }
     ],
-    services: ['Brand Identity', 'Web Design', 'AI Agents'],
+    services: ['Brand Identity', 'Web Design', 'AI Integration & Implementation'],
     accent: '#3A38C7'
   }
 ];
@@ -439,11 +481,11 @@ export const testimonials = [
 export const faqs = [
   {
     q: 'What does a typical project cost?',
-    a: 'Most engagements land between £8k and £60k depending on scope. Brand or website refreshes start around £8k; full rebuilds with AI work tend to sit between £25k and £60k. We send a fixed quote after a 30-minute scoping call — no estimate-and-add-on games.'
+    a: 'Most engagements land between £8k and £80k depending on scope. Brand or website refreshes start around £8k; full rebuilds, AI integrations, and bespoke platforms typically sit between £25k and £80k. We send a fixed quote after a 30-minute scoping call — no estimate-and-add-on games.'
   },
   {
     q: 'How long does a build take?',
-    a: 'A focused site rebuild ships in 6–10 weeks. AI automation work runs in parallel sprints of 2–4 weeks per workflow. We never start a project we can’t finish on the date we promised.'
+    a: 'A focused site rebuild ships in 6–10 weeks. AI integrations, voice agents, and automation work usually run in parallel sprints of 2–4 weeks per workflow. Bespoke platforms are 8–16 weeks depending on data complexity. We never start a project we can’t finish on the date we promised.'
   },
   {
     q: 'Do you work with our existing team?',
@@ -455,11 +497,19 @@ export const faqs = [
   },
   {
     q: 'What stacks do you build on?',
-    a: 'For sites: Next.js, Astro, and Webflow. For commerce: Shopify and Hydrogen. For AI: Claude, GPT, open-weights, n8n, and custom orchestration. We pick the boring choice when it works and the new one only when it pays off.'
+    a: 'Front-end: Next.js, Astro, and Webflow. Back-end and platforms: Node, Postgres, Supabase, Vercel. AI: Claude, GPT, open-weights, n8n, Make, Vapi for voice, Twilio. CRM: HubSpot, Salesforce, Pipedrive, Attio. Data: Fivetran, Airbyte, BigQuery, Snowflake. We pick the boring choice when it works and the new one only when it pays off.'
+  },
+  {
+    q: 'How do AI voice agents actually work? Will my customers know?',
+    a: 'Yes — disclosure is built in by default. Modern voice agents are noticeably good but never deceptive. They handle structured tasks (qualification, booking, FAQs, no-show recovery) and hand off to a human the moment a call gets nuanced. You get every transcript and a quality dashboard.'
+  },
+  {
+    q: 'Is our data safe with you?',
+    a: 'We hold ISO 27001-aligned processes, sign mutual NDAs by default, and run all client data through EU-hosted infrastructure unless you specifically require otherwise. AI prompts and outputs are logged in your own environment, not ours.'
   },
   {
     q: 'Do you keep working with us after launch?',
-    a: 'Optionally. We offer monthly retainers for ongoing growth, AI tuning, and CRO work — but never as a condition of the build. You own the code and the relationship.'
+    a: 'Optionally. We offer monthly retainers for ongoing growth, AI tuning, automation expansion, and CRO — but never as a condition of the build. You own the code, the integrations, and the relationship.'
   },
   {
     q: 'How do we get started?',

@@ -4,8 +4,10 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const interests = [
-  'Web Design', 'Web Development', 'AI Automation', 'AI Agents',
-  'Brand Identity', 'E-commerce', 'SEO', 'Paid Media', 'CRO'
+  'Web Design', 'Website Development', 'Bespoke Platform',
+  'AI Integration', 'AI Chatbot', 'AI Voice Agent', 'AI Automation',
+  'CRM Setup', 'Invoice Automation', 'Data Pipelines',
+  'Brand Identity', 'SEO & CRO'
 ];
 
 const budgets = ['< £10k', '£10–25k', '£25–60k', '£60k+', 'Not sure yet'];

@@ -39,10 +39,14 @@ export function Footer() {
             title="Services"
             links={[
               { href: '/services/web-design', label: 'Web Design' },
-              { href: '/services/web-development', label: 'Web Development' },
+              { href: '/services/web-development', label: 'Website Development' },
+              { href: '/services/bespoke-platforms', label: 'Bespoke Platforms' },
+              { href: '/services/ai-chatbot', label: 'AI Chatbot' },
+              { href: '/services/ai-voice-agent', label: 'AI Voice Agent' },
               { href: '/services/ai-automation', label: 'AI Automation' },
-              { href: '/services/ai-agents', label: 'AI Agents' },
-              { href: '/services', label: 'All services' }
+              { href: '/services/crm-integration', label: 'CRM Integration' },
+              { href: '/services/data-pipelines', label: 'Data Pipelines' },
+              { href: '/services', label: 'All services →' }
             ]}
           />
           <FooterCol
