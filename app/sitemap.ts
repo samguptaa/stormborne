@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { services, caseStudies } from '@/lib/content';
 
-const base = 'https://stormborne.studio';
+const base = 'https://stormborne.org';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();

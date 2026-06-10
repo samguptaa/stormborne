@@ -11,7 +11,7 @@ const docs: Record<string, { title: string; intro: string; sections: { h: string
       { h: 'What we collect', p: 'Contact details you give us via forms or email, basic analytics from the site (Plausible, no cookies), and anything you share with us during a project.' },
       { h: 'Where it lives', p: 'EU-based providers: Fastmail for email, Notion for project docs, Linear for tracking, Vercel for hosting. We can provide a sub-processor list on request.' },
       { h: 'How long we keep it', p: 'Project records for 6 years (UK accounting rules). Contact-form submissions for 24 months unless we’re actively in conversation.' },
-      { h: 'Your rights', p: 'You can ask for a copy of everything we hold on you, or for it to be deleted, by emailing privacy@stormborne.studio.' }
+      { h: 'Your rights', p: 'You can ask for a copy of everything we hold on you, or for it to be deleted, by emailing privacy@stormborne.org.' }
     ]
   },
   terms: {
@@ -30,7 +30,7 @@ const docs: Record<string, { title: string; intro: string; sections: { h: string
     sections: [
       { h: 'Analytics', p: 'Plausible counts page views and rough referrers. It does not set cookies or fingerprint visitors.' },
       { h: 'Embeds', p: 'Some pages embed video from third parties (Vimeo). Those services may set their own cookies if you click play.' },
-      { h: 'Changing your mind', p: 'There’s nothing to opt out of — but if you’d still like us to remove your IP from our analytics view, email privacy@stormborne.studio.' }
+      { h: 'Changing your mind', p: 'There’s nothing to opt out of — but if you’d still like us to remove your IP from our analytics view, email privacy@stormborne.org.' }
     ]
   }
 };

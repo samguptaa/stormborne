@@ -184,7 +184,7 @@ The build is fully functional but a few things still point at placeholders:
   imagery in [`lib/content.ts`](lib/content.ts).
 - **Analytics** — Cloudflare Web Analytics is free and cookieless. Pages
   project → **Settings** → toggle it on.
-- **Real metadata domain** — already set to `https://stormborne.studio` in
+- **Real metadata domain** — already set to `https://stormborne.org` in
   [`app/layout.tsx`](app/layout.tsx) and [`app/sitemap.ts`](app/sitemap.ts).
   Change those to `https://stormborne.org` before launch.
 

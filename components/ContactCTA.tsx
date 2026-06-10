@@ -30,8 +30,8 @@ export function ContactCTA() {
                 <Link href="/contact" className="btn-bolt text-base">
                   Start a project →
                 </Link>
-                <a href="mailto:hello@stormborne.studio" className="btn-ghost text-base text-bone border-bone/25 hover:bg-bolt hover:text-ink hover:border-bolt">
-                  hello@stormborne.studio
+                <a href="mailto:hello@stormborne.org" className="btn-ghost text-base text-bone border-bone/25 hover:bg-bolt hover:text-ink hover:border-bolt">
+                  hello@stormborne.org
                 </a>
               </div>
             </div>

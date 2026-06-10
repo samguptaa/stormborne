@@ -32,7 +32,7 @@ export default function ContactPage() {
               eyebrow="Direct lines"
               title="Skip the form"
               items={[
-                { label: 'Email', value: 'hello@stormborne.studio', href: 'mailto:hello@stormborne.studio' },
+                { label: 'Email', value: 'hello@stormborne.org', href: 'mailto:hello@stormborne.org' },
                 { label: 'Phone', value: '+44 161 555 0142', href: 'tel:+441615550142' },
                 { label: 'Book a call', value: 'cal.com/stormborne', href: 'https://cal.com/stormborne' }
               ]}

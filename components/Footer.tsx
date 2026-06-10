@@ -17,10 +17,10 @@ export function Footer() {
                 Start a project →
               </Link>
               <a
-                href="mailto:hello@stormborne.studio"
+                href="mailto:hello@stormborne.org"
                 className="text-sm text-bone/70 hover:text-bolt link-anim"
               >
-                hello@stormborne.studio
+                hello@stormborne.org
               </a>
             </div>
           </div>
@@ -52,7 +52,7 @@ export function Footer() {
           <FooterCol
             title="Get in touch"
             links={[
-              { href: 'mailto:hello@stormborne.studio', label: 'hello@stormborne.studio' },
+              { href: 'mailto:hello@stormborne.org', label: 'hello@stormborne.org' },
               { href: 'tel:+441615550142', label: '+44 161 555 0142' },
               { href: 'https://cal.com/stormborne', label: 'Book a call' },
               { href: 'https://www.linkedin.com/', label: 'LinkedIn' },

@@ -23,7 +23,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://stormborne.studio'),
+  metadataBase: new URL('https://stormborne.org'),
   title: {
     default: 'Stormborne — Web design & AI automation studio',
     template: '%s · Stormborne'
