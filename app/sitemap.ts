@@ -6,7 +6,7 @@ const base = 'https://stormborne.org';
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const staticPaths = ['', '/services', '/work', '/process', '/about', '/insights', '/contact'];
-  const legalPaths = ['/legal/privacy', '/legal/terms', '/legal/cookies'];
+  const legalPaths = ['/privacy', '/legal/privacy', '/legal/terms', '/legal/cookies'];
 
   const entries: MetadataRoute.Sitemap = [
     ...staticPaths.map((p) => ({

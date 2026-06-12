@@ -71,7 +71,7 @@ export function Footer() {
         <div className="mt-12 flex flex-col md:flex-row md:items-center justify-between gap-6 text-xs font-mono uppercase tracking-[0.18em] text-bone/50">
           <div>© 2026 Stormborne Studio Ltd · Reg 14829301</div>
           <div className="flex flex-wrap items-center gap-6">
-            <Link href="/legal/privacy" className="link-anim hover:text-bone">Privacy</Link>
+            <Link href="/privacy" className="link-anim hover:text-bone">Privacy</Link>
             <Link href="/legal/terms" className="link-anim hover:text-bone">Terms</Link>
             <Link href="/legal/cookies" className="link-anim hover:text-bone">Cookies</Link>
             <span className="flex items-center gap-2">
