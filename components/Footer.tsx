@@ -54,8 +54,7 @@ export function Footer() {
             links={[
               { href: 'mailto:hello@stormborne.org', label: 'hello@stormborne.org' },
               { href: 'tel:+447917293285', label: '+44 7917 293285' },
-              { href: 'https://cal.com/stormborne', label: 'Book a call' },
-              { href: 'https://www.linkedin.com/', label: 'LinkedIn' }
+              { href: 'https://cal.com/samaksh-gupta-itgfoi', label: 'Book a call' }
             ]}
           />
         </div>

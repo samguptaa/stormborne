@@ -149,8 +149,8 @@ curl -sI https://stormborne.org | grep -i strict-transport
 ```
 
 In the Cloudflare dashboard, **Analytics** under your Pages project shows
-real-time requests once traffic starts. **Functions** will be empty — this is
-a fully static site.
+real-time requests once traffic starts. **Functions** will show one entry —
+`/api/contact`, the contact-form handler (see section 7).
 
 ---
 
@@ -168,25 +168,108 @@ production"** on any prior build. Zero downtime.
 
 ---
 
-## 7 · After launch — things to wire up
+## 7 · Wire the contact form (Resend)
 
-The build is fully functional but a few things still point at placeholders:
+The contact form at [`/contact`](https://stormborne.org/contact) is wired to
+a Cloudflare Pages Function at
+[`functions/api/contact.ts`](functions/api/contact.ts). It validates the
+payload (with a honeypot for basic bot defence) and forwards each submission
+to **hello@stormborne.org** via Resend, with `Reply-To` set to the
+prospect's email so hitting Reply lands straight in their inbox.
 
-- **Contact form** ([components/ContactForm.tsx](components/ContactForm.tsx))
-  currently `preventDefault()`s and flips to a success state. Wire it to a
-  real backend before you launch. Cheapest options:
-  - **Cloudflare Pages Functions** (`functions/contact.ts`) → forward to email.
-  - **Formspark / Web3Forms / Formspree** — paste a single endpoint URL.
-  - **Resend** API call from a Pages Function — best long-term.
+You need to set up Resend once. ~10 minutes including DNS propagation.
+
+### a) Create a Resend account
+
+Sign up at <https://resend.com>. Free up to 3,000 emails/month and 100/day —
+plenty for an agency contact form.
+
+### b) Verify `stormborne.org` as a sender domain
+
+Resend → **Domains** → **Add Domain** → enter `stormborne.org`. They'll show
+three DNS records to add (SPF, DKIM, MX for return-path). Since DNS for
+`stormborne.org` is on Cloudflare:
+
+1. Cloudflare dashboard → **Websites** → `stormborne.org` → **DNS** → **Records**
+2. Click **Add record** for each of the three rows Resend showed.
+3. **Important:** for each record, set the **Proxy status** to **DNS only**
+   (grey cloud, not orange) — Cloudflare's proxy breaks email DNS verification.
+4. Back in Resend, click **Verify DNS Records**. Usually verifies within a
+   minute; can take up to a few hours.
+
+Status goes from `Pending` → `Verified` when DNS resolves correctly.
+
+### c) Create an API key
+
+Resend → **API Keys** → **Create API Key**. Name: `stormborne-pages`.
+Permission: **Sending access** only (not Full Access). Domain: restrict to
+`stormborne.org`. Copy the key — you only see it once.
+
+### d) Add the key as a Cloudflare environment variable
+
+Cloudflare dashboard → **Workers & Pages** → **stormborne** → **Settings** →
+**Environment variables**.
+
+Under **Production**, click **Add variable**:
+
+| Variable name      | Value                            | Type      |
+| ------------------ | -------------------------------- | --------- |
+| `RESEND_API_KEY`   | the key from step c              | **Secret** |
+
+Optional overrides (set them only if you want different defaults):
+
+| Variable name      | Default                                          |
+| ------------------ | ------------------------------------------------ |
+| `CONTACT_TO`       | `hello@stormborne.org`                           |
+| `CONTACT_FROM`     | `Stormborne <hello@stormborne.org>`              |
+
+Click **Save**. Optionally also add the same variables under **Preview** so
+the form works on PR preview deploys too.
+
+### e) Trigger a new deploy
+
+Environment variables only apply to new deployments. Either push a commit or
+go to **GitHub → Actions →** latest run **→ Re-run all jobs**. Once the
+deploy lands, submit a test message through the form. It should arrive at
+`hello@stormborne.org` within a few seconds, formatted with name, email,
+company, interests, budget, and the message.
+
+---
+
+## 8 · After launch — remaining placeholders
+
+The site is functional. Before you start pointing prospects at it, the
+following bits are still placeholders worth swapping:
+
 - **Newsletter form** ([components/NewsletterForm.tsx](components/NewsletterForm.tsx))
-  same story — point at Buttondown, ConvertKit, or Resend Audiences.
-- **Cover images** — currently Unsplash placeholders. Swap for your own
-  imagery in [`lib/content.ts`](lib/content.ts).
-- **Analytics** — Cloudflare Web Analytics is free and cookieless. Pages
-  project → **Settings** → toggle it on.
-- **Real metadata domain** — already set to `https://stormborne.org` in
-  [`app/layout.tsx`](app/layout.tsx) and [`app/sitemap.ts`](app/sitemap.ts).
-  Change those to `https://stormborne.org` before launch.
+  is still cosmetic — wire it to Buttondown, ConvertKit, or a second Pages
+  Function (`functions/api/newsletter.ts`) following the same pattern as the
+  contact form.
+- **Case-study cover images** — currently Unsplash stock photos. Swap for
+  your own imagery in [`lib/content.ts`](lib/content.ts).
+- **Cloudflare Web Analytics** — free and cookieless. Pages project →
+  **Settings** → **Web Analytics** → toggle it on. No banner needed since
+  no cookies are set.
+- **Insights** — six placeholder essay slugs that all render the same
+  "essay on the way" page. Either write one or two real essays or remove the
+  Insights link from the nav until you do.
+- **Q3 / FY26 copy** — the "Booking projects · Q3 2026" pill in the nav and
+  the "Slots remaining · 4 · for Q3 2026" tile on the contact page age over
+  time. Treat these as quarterly updates.
+
+### Testing the form locally
+
+`next dev` won't run Pages Functions — they only run on Cloudflare's
+infrastructure. To test the contact form locally with the real function:
+
+```bash
+npm run build
+npx wrangler pages dev out --compatibility-date=2024-12-01
+```
+
+Wrangler boots the static export and the function together on
+`http://localhost:8788`. You'll need `RESEND_API_KEY` in your local
+environment too (`export RESEND_API_KEY=...` before the wrangler command).
 
 ---
 
@@ -201,5 +284,9 @@ The build is fully functional but a few things still point at placeholders:
 | Images return 404 in production                                         | `next/image` with `unoptimized: true` serves files as-is. Make sure the source URL is reachable.   |
 | 308 redirect loop on apex                                               | A leftover A record at your old DNS provider. Remove it.                                           |
 | `Next.js requires Node >= 18.17`                                        | Set Node to 22 in CI ([`.nvmrc`](.nvmrc) and the workflow already do this).                        |
+| Contact form shows "Contact form is not configured"                     | `RESEND_API_KEY` env var is missing in Cloudflare Pages → Settings → Environment variables. Add it and redeploy (section 7d).                   |
+| Contact form shows "We couldn't send your message"                      | Resend rejected the request — usually because the sender domain isn't verified yet (section 7b) or the API key was revoked. Check the Function logs in Cloudflare → Workers & Pages → stormborne → Functions. |
+| Resend domain stuck on `Pending`                                        | Make sure the three DNS records you added in Cloudflare are set to **DNS only** (grey cloud) — the orange proxy breaks email DNS verification.   |
+| Form submits but no email arrives                                       | Check Resend → **Emails** → most recent — if it shows `delivered`, look in your spam folder. If it shows `bounced`, the destination address rejects mail from your verified sender. |
 
 That's the whole deploy. Push, point DNS, walk away.

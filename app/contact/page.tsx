@@ -34,7 +34,7 @@ export default function ContactPage() {
               items={[
                 { label: 'Email', value: 'hello@stormborne.org', href: 'mailto:hello@stormborne.org' },
                 { label: 'Phone', value: '+44 7917 293285', href: 'tel:+447917293285' },
-                { label: 'Book a call', value: 'cal.com/stormborne', href: 'https://cal.com/stormborne' }
+                { label: 'Book a call', value: 'cal.com/samaksh-gupta-itgfoi', href: 'https://cal.com/samaksh-gupta-itgfoi' }
               ]}
             />
             <SideCard
