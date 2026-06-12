@@ -11,15 +11,6 @@ export const metadata: Metadata = {
     'Stormborne is a UK-based design and engineering studio. Small, senior, and built for the kind of work that compounds.'
 };
 
-const team = [
-  { name: 'Iona Vance', role: 'Founder · Creative Director', city: 'Manchester' },
-  { name: 'Hari Nair', role: 'Head of Engineering', city: 'Lisbon' },
-  { name: 'Saoirse Lyle', role: 'Brand Lead', city: 'Edinburgh' },
-  { name: 'Eitan Brook', role: 'AI Practice Lead', city: 'Berlin' },
-  { name: 'Mira Castel', role: 'CRO & Strategy', city: 'London' },
-  { name: 'Theo Maren', role: 'Senior Designer', city: 'Bristol' }
-];
-
 export default function AboutPage() {
   return (
     <>
@@ -62,42 +53,6 @@ export default function AboutPage() {
               </div>
             </div>
           </Reveal>
-        </div>
-      </section>
-
-      <section className="py-16 md:py-24 surface-ink">
-        <div className="container-page">
-          <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-            <div>
-              <div className="eyebrow text-bone/50 mb-4">The team</div>
-              <h2 className="font-display text-display-lg text-bone">
-                Small.
-                <br />
-                <span className="italic text-bolt">Senior.</span>
-              </h2>
-            </div>
-            <p className="text-bone/65 text-lg max-w-md">
-              Eleven of us. No juniors-as-cost-savers, no offshore pyramids. The person
-              who pitches your project also ships it.
-            </p>
-          </div>
-
-          <ul className="grid gap-px overflow-hidden rounded-3xl border border-bone/10 bg-bone/10 md:grid-cols-3">
-            {team.map((t, i) => (
-              <Reveal key={t.name} as="li" delay={i * 0.04} className="bg-ink p-8 hover:bg-storm/15 transition-colors">
-                <div className="aspect-square w-14 rounded-full mb-6"
-                  style={{
-                    background: `linear-gradient(135deg, ${['#5B5BFF','#E8FF52','#FF7849','#0B0D10','#3A38C7','#FAF7F2'][i % 6]}, #0B0D10)`
-                  }}
-                />
-                <div className="font-display text-2xl text-bone">{t.name}</div>
-                <div className="mt-1 text-sm text-bone/65">{t.role}</div>
-                <div className="mt-6 text-xs font-mono uppercase tracking-[0.18em] text-bone/40">
-                  {t.city}
-                </div>
-              </Reveal>
-            ))}
-          </ul>
         </div>
       </section>
 

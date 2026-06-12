@@ -39,17 +39,9 @@ export function Hero() {
         aria-hidden
       >
         <svg viewBox="0 0 220 280" width="280" height="360">
-          <defs>
-            <linearGradient id="bolt-grad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#E8FF52" />
-              <stop offset="100%" stopColor="#5B5BFF" />
-            </linearGradient>
-          </defs>
           <path
             d="M120 6 L20 158 H80 L62 274 L200 110 H132 L150 6 Z"
-            fill="url(#bolt-grad)"
-            stroke="#0B0D10"
-            strokeWidth="2"
+            fill="#0B0D10"
             strokeLinejoin="round"
           />
         </svg>
@@ -109,8 +101,8 @@ export function Hero() {
               ))}
             </div>
             <div>
-              <div className="text-ink/90 font-medium">4.9 / 5 · 112 reviews</div>
-              <div className="text-xs text-mist">Google, Clutch &amp; The Drum</div>
+              <div className="text-ink/90 font-medium">4.9 / 5 · 14 client reviews</div>
+              <div className="text-xs text-mist">Independently collected</div>
             </div>
           </div>
         </motion.div>
@@ -123,10 +115,10 @@ export function Hero() {
           className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-px overflow-hidden rounded-3xl border border-ink/10 bg-ink/10"
         >
           {[
-            { v: '120+', l: 'Sites & systems shipped' },
-            { v: '£42M', l: 'Revenue moved through our builds' },
-            { v: '62%', l: 'Avg. tier-1 deflection from AI agents' },
-            { v: '4.9 / 5', l: 'Client rating across 112 reviews' }
+            { v: '28', l: 'Projects shipped' },
+            { v: '£1.2M', l: 'FY26 studio revenue' },
+            { v: '15', l: 'Active clients' },
+            { v: '4.9 / 5', l: 'Across 14 client reviews' }
           ].map((s) => (
             <div
               key={s.l}

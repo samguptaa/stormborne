@@ -33,7 +33,7 @@ export default function ContactPage() {
               title="Skip the form"
               items={[
                 { label: 'Email', value: 'hello@stormborne.org', href: 'mailto:hello@stormborne.org' },
-                { label: 'Phone', value: '+44 161 555 0142', href: 'tel:+441615550142' },
+                { label: 'Phone', value: '+44 7917 293285', href: 'tel:+447917293285' },
                 { label: 'Book a call', value: 'cal.com/stormborne', href: 'https://cal.com/stormborne' }
               ]}
             />
@@ -41,7 +41,7 @@ export default function ContactPage() {
               eyebrow="Studio"
               title="Where we work"
               items={[
-                { label: 'Hub', value: '4th Floor, Anchor House, Manchester M1 1JE' },
+                { label: 'Hub', value: '10 York Rd, London SE1 7ND' },
                 { label: 'Hours', value: 'Mon–Thu · 09:00–18:00 GMT' },
                 { label: 'Fridays', value: 'Reading & deep work — async only' }
               ]}

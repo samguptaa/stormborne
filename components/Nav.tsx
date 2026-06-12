@@ -130,7 +130,7 @@ export function Nav() {
                   Start a project →
                 </Link>
                 <div className="text-xs font-mono uppercase tracking-[0.18em] text-bone/60">
-                  hello@stormborne.org · +44 7917293285
+                  hello@stormborne.org · +44 7917 293285
                 </div>
               </div>
             </div>

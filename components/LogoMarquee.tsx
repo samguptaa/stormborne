@@ -5,7 +5,7 @@ export function LogoMarquee() {
   return (
     <section className="border-y border-ink/8 bg-bone py-8 overflow-hidden marquee-mask">
       <div className="container-page mb-6">
-        <div className="eyebrow text-center">Trusted by ambitious teams across the UK, EU and US</div>
+        <div className="eyebrow text-center">Sectors we know inside out — UK, EU and US</div>
       </div>
       <div className="flex animate-marquee whitespace-nowrap will-change-transform">
         {row.map((c, i) => (

@@ -53,10 +53,9 @@ export function Footer() {
             title="Get in touch"
             links={[
               { href: 'mailto:hello@stormborne.org', label: 'hello@stormborne.org' },
-              { href: 'tel:+441615550142', label: '+44 161 555 0142' },
+              { href: 'tel:+447917293285', label: '+44 7917 293285' },
               { href: 'https://cal.com/stormborne', label: 'Book a call' },
-              { href: 'https://www.linkedin.com/', label: 'LinkedIn' },
-              { href: 'https://read.cv/stormborne', label: 'Read.cv' }
+              { href: 'https://www.linkedin.com/', label: 'LinkedIn' }
             ]}
           />
         </div>

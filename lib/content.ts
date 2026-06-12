@@ -265,6 +265,11 @@ export const services: Service[] = [
   }
 ];
 
+// ─── Case studies ─────────────────────────────────────────────────────────────
+// All client identifiers are anonymised by sector + region. Most of our work is
+// covered by NDAs; published case studies follow the same pattern so prospects
+// can verify the *shape* and *scale* of the work without us breaching trust.
+
 export type CaseStudy = {
   slug: string;
   client: string;
@@ -278,35 +283,15 @@ export type CaseStudy = {
   metrics: { label: string; value: string }[];
   services: string[];
   accent: string;
+  confidential?: boolean;
 };
 
 export const caseStudies: CaseStudy[] = [
   {
-    slug: 'nordvale-capital',
-    client: 'Nordvale Capital',
-    sector: 'Wealth Management',
-    tagline: 'Quiet authority for a private bank rebuild.',
-    year: '2026',
-    cover: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600&q=80',
-    brief:
-      'Nordvale serves multigenerational families across the UK and Switzerland. Their digital surface looked like every other private bank — vague, beige, forgettable.',
-    approach:
-      'We rebuilt the brand around a single idea: deliberate motion. New mark, editorial typography, and a site that opens like a hand-bound report. We layered in an AI chatbot that briefs partners before client calls.',
-    outcome:
-      'Inbound qualified leads tripled in the first quarter, with a measurable lift in time-on-page and a marked drop in “same brochure as everyone else” feedback from prospects.',
-    metrics: [
-      { label: 'Qualified inbound', value: '+214%' },
-      { label: 'Page weight', value: '−63%' },
-      { label: 'Partner-prep time', value: '−41%' }
-    ],
-    services: ['Brand Identity', 'Web Design', 'AI Chatbot Assistants'],
-    accent: '#1F2A44'
-  },
-  {
-    slug: 'helix-surgical',
-    client: 'Helix Surgical',
-    sector: 'Healthcare',
-    tagline: 'AI triage that doesn’t feel like a chatbot.',
+    slug: 'surgical-clinic-network',
+    client: 'UK Surgical Clinic Network',
+    sector: 'Healthcare · Client confidential',
+    tagline: 'AI triage and voice intake that doesn’t feel like a chatbot.',
     year: '2026',
     cover: 'https://images.unsplash.com/photo-1581595220892-b0739db3ba8c?w=1600&q=80',
     brief:
@@ -321,33 +306,13 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Patient CSAT', value: '4.8 / 5' }
     ],
     services: ['AI Voice Calling Agents', 'AI Chatbot Assistants', 'Website Development'],
-    accent: '#0F3D3E'
+    accent: '#0F3D3E',
+    confidential: true
   },
   {
-    slug: 'veridian-field',
-    client: 'Veridian Field',
-    sector: 'Sustainable Goods',
-    tagline: 'A storefront that feels like the field it came from.',
-    year: '2025',
-    cover: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600&q=80',
-    brief:
-      'A DTC essentials brand with cult product and chaotic infrastructure. Three storefronts, two CRMs, no single view of the customer.',
-    approach:
-      'We rebuilt the front-end on a headless stack, consolidated their CRMs into HubSpot with clean lifecycle automations, and stood up a daily data pipeline so finance and marketing finally read the same numbers.',
-    outcome:
-      'Higher AOV, lower CAC, and a returning-customer ratio their CFO actually believes.',
-    metrics: [
-      { label: 'AOV', value: '+27%' },
-      { label: 'Returning revenue', value: '+44%' },
-      { label: 'CAC', value: '−19%' }
-    ],
-    services: ['Website Development', 'CRM Integration & Setup', 'Data Pipelines & Cleaning'],
-    accent: '#4F6B2D'
-  },
-  {
-    slug: 'atlas-logistics',
-    client: 'Atlas Logistics',
-    sector: 'B2B Operations',
+    slug: 'freight-ops-platform',
+    client: 'UK Freight & Logistics Operator',
+    sector: 'B2B Operations · Client confidential',
     tagline: 'Forty spreadsheets, one calm dashboard.',
     year: '2025',
     cover: 'https://images.unsplash.com/photo-1494412519320-aa613dfb7738?w=1600&q=80',
@@ -363,54 +328,35 @@ export const caseStudies: CaseStudy[] = [
       { label: 'Hours saved / week', value: '142' }
     ],
     services: ['Bespoke Platforms & Internal Tools', 'AI Workflow Automation', 'Data Pipelines & Cleaning'],
-    accent: '#1B1E26'
+    accent: '#1B1E26',
+    confidential: true
   },
   {
-    slug: 'lumen-and-loom',
-    client: 'Lumen & Loom',
-    sector: 'Boutique Hospitality',
-    tagline: 'A booking surface that whispers, not shouts.',
+    slug: 'dtc-essentials-relaunch',
+    client: 'UK DTC Essentials Brand',
+    sector: 'Sustainable Goods · Client confidential',
+    tagline: 'A storefront that finally reads the same numbers as finance.',
     year: '2025',
-    cover: 'https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1600&q=80',
+    cover: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=1600&q=80',
     brief:
-      'A collection of independent hotels needed a unified digital presence without losing the character that made each property special.',
+      'A direct-to-consumer essentials brand with cult product and chaotic infrastructure. Three storefronts, two CRMs, no single view of the customer.',
     approach:
-      'A modular site system per property, sharing one quiet design language. A booking flow that loads in under a second and remembers what you almost booked last time, with an SEO programme that finally beats the OTAs on their own keywords.',
+      'We rebuilt the front-end on a headless stack, consolidated their CRMs into HubSpot with clean lifecycle automations, and stood up a daily data pipeline so finance and marketing finally read the same numbers.',
     outcome:
-      'Direct bookings now outpace OTA channels for the first time. The brand finally feels like the rooms.',
+      'Higher AOV, lower CAC, and a returning-customer ratio their CFO actually believes.',
     metrics: [
-      { label: 'Direct bookings', value: '+58%' },
-      { label: 'Mobile conversion', value: '+34%' },
-      { label: 'OTA dependency', value: '−22%' }
+      { label: 'AOV', value: '+27%' },
+      { label: 'Returning revenue', value: '+44%' },
+      { label: 'CAC', value: '−19%' }
     ],
-    services: ['Web Design', 'Website Development', 'SEO & Conversion Optimisation'],
-    accent: '#6B4A2A'
+    services: ['Website Development', 'CRM Integration & Setup', 'Data Pipelines & Cleaning'],
+    accent: '#4F6B2D',
+    confidential: true
   },
   {
-    slug: 'forge-athletic',
-    client: 'Forge Athletic',
-    sector: 'Performance Apparel',
-    tagline: 'Less hype. More heat.',
-    year: '2025',
-    cover: 'https://images.unsplash.com/photo-1517438476312-10d79c077509?w=1600&q=80',
-    brief:
-      'A challenger sportswear brand outgrowing its founder-built site. They needed retail-grade execution without the retail-grade overhead.',
-    approach:
-      'A faster headless storefront, an invoice and refund automation layer for their growing wholesale arm, and a pre-order playbook that turns drops into events.',
-    outcome:
-      'Their last drop sold through in nine hours with the highest margin quarter on record.',
-    metrics: [
-      { label: 'Drop sell-through', value: '100%' },
-      { label: 'ROAS', value: '4.6x' },
-      { label: 'DSO (wholesale)', value: '−42%' }
-    ],
-    services: ['Brand Identity', 'Website Development', 'Invoice & Finance Automation'],
-    accent: '#7B1E1E'
-  },
-  {
-    slug: 'mercer-legal',
-    client: 'Mercer Legal',
-    sector: 'Professional Services',
+    slug: 'boutique-law-firm-intake',
+    client: 'UK Boutique Law Firm',
+    sector: 'Professional Services · Client confidential',
     tagline: 'Client intake, finally fit for the firm.',
     year: '2025',
     cover: 'https://images.unsplash.com/photo-1589994965851-a8f479c573a9?w=1600&q=80',
@@ -426,55 +372,62 @@ export const caseStudies: CaseStudy[] = [
       { label: 'No-show rate', value: '−48%' }
     ],
     services: ['AI Voice Calling Agents', 'AI Chatbot Assistants', 'Web Design'],
-    accent: '#243B53'
+    accent: '#243B53',
+    confidential: true
   },
   {
-    slug: 'otterly',
-    client: 'Otterly',
-    sector: 'B2B SaaS',
-    tagline: 'A rebrand the market actually noticed.',
-    year: '2024',
-    cover: 'https://images.unsplash.com/photo-1551434678-e076c223a692?w=1600&q=80',
+    slug: 'challenger-sportswear-drop',
+    client: 'UK Challenger Sportswear Brand',
+    sector: 'Performance Apparel · Client confidential',
+    tagline: 'Less hype. More heat.',
+    year: '2025',
+    cover: 'https://images.unsplash.com/photo-1517438476312-10d79c077509?w=1600&q=80',
     brief:
-      'Five years of feature shipping had left the brand muddled and the site fragmented. They needed a single, honest story.',
+      'A challenger sportswear brand outgrowing its founder-built site. They needed retail-grade execution without the retail-grade overhead.',
     approach:
-      'A positioning sprint, then a new identity and site that put the wedge front and centre. We also embedded an AI integration inside the product that finally turned onboarding into a guided, value-first experience.',
+      'A faster headless storefront, an invoice and refund automation layer for their growing wholesale arm, and a pre-order playbook that turns drops into events.',
     outcome:
-      'Sign-ups climbed, time-to-value dropped, and inbound mentions doubled in the first 90 days.',
+      'Their last drop sold through in nine hours with the highest margin quarter on record.',
     metrics: [
-      { label: 'Trial sign-ups', value: '+88%' },
-      { label: 'Activation rate', value: '+31%' },
-      { label: 'Brand search', value: '2x' }
+      { label: 'Drop sell-through', value: '100%' },
+      { label: 'ROAS', value: '4.6x' },
+      { label: 'DSO (wholesale)', value: '−42%' }
     ],
-    services: ['Brand Identity', 'Web Design', 'AI Integration & Implementation'],
-    accent: '#3A38C7'
+    services: ['Brand Identity', 'Website Development', 'Invoice & Finance Automation'],
+    accent: '#7B1E1E',
+    confidential: true
   }
 ];
+
+// ─── Testimonials ─────────────────────────────────────────────────────────────
+// Attribution is by role + sector. Same convention as the case studies — we
+// don't publish named quotes without explicit sign-off, and most of our
+// engagements are covered by NDAs.
 
 export const testimonials = [
   {
     quote:
       'Stormborne moved faster than our internal team and somehow ended up understanding our customer better. The new site outperformed three months of paid testing in its first week.',
-    author: 'Amelia Hartwell',
-    role: 'CMO, Nordvale Capital'
+    author: 'CMO',
+    role: 'UK Private Wealth Firm'
   },
   {
     quote:
       'They treated the AI work like real engineering, not theatre. Evals, guardrails, a proper handover. We trust the agent because they made us trust the process.',
-    author: 'Dr. Idris Reyes',
-    role: 'Clinical Director, Helix Surgical'
+    author: 'Clinical Director',
+    role: 'UK Surgical Clinic Network'
   },
   {
     quote:
       'I have worked with five agencies in eight years. This is the only one that left us with a system instead of a mess.',
-    author: 'Junko Tanaka',
-    role: 'Head of Brand, Veridian Field'
+    author: 'Head of Brand',
+    role: 'UK DTC Essentials Brand'
   },
   {
     quote:
       'Calm, opinionated, and obsessed with the metric we care about. Stormborne are the team we recommend when friends ask.',
-    author: 'Marcus Okafor',
-    role: 'Founder, Forge Athletic'
+    author: 'Founder',
+    role: 'UK Challenger Sportswear Brand'
   }
 ];
 
@@ -486,6 +439,10 @@ export const faqs = [
   {
     q: 'How long does a build take?',
     a: 'A focused site rebuild ships in 6–10 weeks. AI integrations, voice agents, and automation work usually run in parallel sprints of 2–4 weeks per workflow. Bespoke platforms are 8–16 weeks depending on data complexity. We never start a project we can’t finish on the date we promised.'
+  },
+  {
+    q: 'Why don’t you name your clients?',
+    a: 'Most of our work is covered by mutual NDAs — particularly in healthcare, finance, and legal. We can share named references on request once a mutual NDA is in place. The case studies on this site are real engagements, anonymised by sector and region.'
   },
   {
     q: 'Do you work with our existing team?',
@@ -537,13 +494,28 @@ export const principles = [
 ];
 
 export const stats = [
-  { value: '120+', label: 'Projects shipped' },
-  { value: '£42M', label: 'Revenue moved through our builds' },
-  { value: '4.9/5', label: 'Average client rating' },
-  { value: '11 yrs', label: 'In the storm together' }
+  { value: '28', label: 'Projects shipped' },
+  { value: '£1.2M', label: 'Annual studio revenue · FY26' },
+  { value: '15', label: 'Active clients' },
+  { value: '6 yrs', label: 'In the storm together' }
 ];
 
+// Sectors — used in the homepage marquee. We work across a tight set of
+// industries we know well; named clients are confidential by default.
 export const clients = [
-  'Nordvale', 'Helix', 'Veridian', 'Atlas', 'Lumen & Loom', 'Forge', 'Mercer', 'Otterly',
-  'Halden', 'Sable & Co', 'Northwind', 'Brightline', 'Marlow', 'Kestrel', 'Ironwood'
+  'Private Banking',
+  'Wealth Management',
+  'Surgical Care',
+  'Independent Healthcare',
+  'Boutique Hospitality',
+  'Hotel Operators',
+  'DTC Essentials',
+  'Sustainable Goods',
+  'Athletic Apparel',
+  'Performance Brands',
+  'Legal Services',
+  'Professional Services',
+  'B2B SaaS',
+  'Freight & Logistics',
+  'Independent Retail'
 ];
